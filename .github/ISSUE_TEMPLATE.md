@@ -1,5 +1,5 @@
 ---
-title: Papers - December 28, 2026
+title: Papers - December 29, 2026
 labels: documentation
 ---
 ## MLLM - Preview 15 papers
